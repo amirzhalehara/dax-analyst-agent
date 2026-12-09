@@ -11,7 +11,7 @@ so the whole agent loop is visible in about 80 lines (`agent.py`).
 > → the agent calls `get_price_history` and `get_stock_snapshot` for both stocks,
 > uses `calculate` for the returns, and replies with a table, takeaways and risks.
 
-<!-- TODO: add a screenshot or GIF of the app here -->
+![DAX Analyst Agent screenshot](assets/demo.png)
 
 ## How it works
 
