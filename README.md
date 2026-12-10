@@ -56,7 +56,6 @@ python -m streamlit run app.py
 ## Next steps
 
 - [ ] Add a news tool so the agent can explain *why* a stock moved
-- [ ] Add the same agent on the OpenAI API and compare the answers
 - [ ] Add a small test set of questions to check answer quality
 
 *Not investment advice. Data from Yahoo Finance via `yfinance`.*
