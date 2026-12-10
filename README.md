@@ -37,18 +37,21 @@ question → Claude decides → needs data? ──yes──→ Python runs the t
 ## Run it
 
 ```bash
-git clone https://github.com/<your-username>/dax-analyst-agent.git
+git clone https://github.com/amirzhalehara/dax-analyst-agent.git
 cd dax-analyst-agent
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env        # then paste your Anthropic API key into .env
 python agent.py "How has SAP performed over the last 6 months?"
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 ## What I learned
 
-<!-- TODO: write 3–5 bullets in your own words after you've built it -->
+- **An agent is a loop, not magic.** The model only *requests* tools; my code runs them and sends the results back. Watching it call two data tools in parallel, then three calculations, made this concrete.
+- **Tool descriptions are prompts.** The model decides which tool to use from its description, so clear descriptions matter as much as the code.
+- **LLMs shouldn't do arithmetic.** A calculator tool makes every return exact, and it never runs model output with `eval()`, so the model can't run arbitrary code.
+- **Environments matter.** The app first failed because Streamlit started from Anaconda's Python instead of the project's virtual environment; `python -m streamlit` fixed it.
 
 ## Next steps
 
