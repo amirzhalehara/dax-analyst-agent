@@ -5,7 +5,7 @@ You ask a question in plain language. The agent decides which tools to call
 (fundamentals, price history, a calculator), runs them, and writes a short analyst memo.
 
 Built from scratch on the **Anthropic Claude API** with tool calling. No agent framework,
-so the whole agent loop is visible under 100 lines (`agent.py`).
+so the whole agent loop is visible in under 100 lines (`agent.py`).
 
 > Example: *"Compare SAP and Siemens over the last year. Which looks cheaper on valuation?"*
 > → the agent calls `get_price_history` and `get_stock_snapshot` for both stocks,
